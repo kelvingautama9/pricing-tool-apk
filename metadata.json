@@ -1,0 +1,6 @@
+{
+  "name": "Carton Sheet Calc",
+  "description": "Kalkulator pricing, MOQ, dan tonnage carton sheet pekerjaan ku.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
